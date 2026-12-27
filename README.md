@@ -283,7 +283,7 @@ The dataset and selected experimental artifacts are excluded from GitHub where a
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prathikasavusani/Diabetic_Retinopathy_Project_V2.git
+git clone https://github.com/Jayaditya1212/Diabetic_Retinopathy_Project_V2.git
 cd Diabetic_Retinopathy_Project_V2
 ```
 
@@ -369,6 +369,6 @@ It is not a clinically validated diagnostic system and must not be used to diagn
 
 **Project:** Diabetic Retinopathy Grading Using Deep Learning
 
-**Repository:** [Diabetic_Retinopathy_Project_V2](https://github.com/prathikasavusani/Diabetic_Retinopathy_Project_V2)
+**Repository:** [Diabetic_Retinopathy_Project_V2](https://github.com/Jayaditya1212/Diabetic_Retinopathy_Project_V2)
 
 **Research Focus:** CNN Classification, Transfer Learning, Image Quality Assessment, Uncertainty Estimation and Selective Prediction.
