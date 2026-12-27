@@ -1,7 +1,7 @@
 
 from pathlib import Path
 
-import albumentations as A
+
 import cv2
 import numpy as np
 import streamlit as st
@@ -89,10 +89,12 @@ def load_models():
 
     cfg = timm.get_pretrained_cfg(MODEL_NAME)
 
-    norm = A.Normalize(
-        mean=cfg.mean,
-        std=cfg.std
-    )
+    mean = np.array(cfg.mean,dtype=np.float32)
+    std = np.array(cfg.std, dtype=np.float32)
+
+    def norm(image):
+        return{"image": (image.astype(np.float32)/255 - mean)/std}
+    
 
     models = []
 
